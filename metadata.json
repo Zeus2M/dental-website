@@ -1,0 +1,7 @@
+{
+  "name": "Belleville Dental",
+  "description": "A comprehensive dental health awareness and information portal featuring educational resources, product catalogs, and research media.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
